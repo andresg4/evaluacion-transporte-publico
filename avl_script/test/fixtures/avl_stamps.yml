@@ -1,0 +1,23 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  timestamp: MyString
+  id: MyString
+  latitud: MyString
+  longitud: MyString
+  codigoBus: MyString
+  codigoEmpresa: MyString
+  frecuencia: MyString
+  variante: MyString
+  linea: MyString
+
+two:
+  timestamp: MyString
+  id: MyString
+  latitud: MyString
+  longitud: MyString
+  codigoBus: MyString
+  codigoEmpresa: MyString
+  frecuencia: MyString
+  variante: MyString
+  linea: MyString
